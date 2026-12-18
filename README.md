@@ -1,6 +1,8 @@
 # Face++ Algorithm Audit
 I used Python and Excel to evaluate Face++ face detection, age estimation, and agreement with course-provided gender labels. I compared age-estimation performance across combinations of reference race/ethnicity and gender and tested how a two-year tolerance affected the results.
 
+**Full report:** [Face++ Algorithm Audit Report (PDF)](report/FacePlusPlus_Audit_Report.pdf)
+
 ## Key findings
 - Face++ returned exactly one face for 786 of 795 valid API responses (98.9%).
 - 245 of 786 scorable age estimates (31.2%) fell within the reference age range. Allowing a two-year tolerance increased measured accuracy to 348 of 786 (44.3%) on the same predictions.
